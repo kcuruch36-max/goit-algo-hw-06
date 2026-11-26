@@ -96,8 +96,3 @@ print(f"{john.name}: {found_phone}") # Виведення: John: 5555555555
     # Видалення запису Jane
 book.delete("Jane")
 print(book)
-
-try:
-    john.add_phone("12345")
-except ValueError as e:
-    print("Validation error:", e)
